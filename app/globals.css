@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-poppins), sans-serif;
+  
+  --color-brand-purple: #6C3CE1;
+  --color-brand-purple-dark: #4C24AC;
+  --color-brand-blue: #4F8CF7;
+  --color-brand-gold: #FBBF24;
+}
+
+/* Custom glowing, heartbeat, and ambient styles */
+@keyframes heart-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.9; }
+}
+
+@keyframes slow-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 0.55; }
+}
+
+@keyframes status-blink {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.96); }
+}
+
+.animate-heart-pulse {
+  animation: heart-pulse 2s infinite ease-in-out;
+}
+
+.animate-slow-spin {
+  animation: slow-spin 25s infinite linear;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 4s infinite ease-in-out;
+}
+
+.animate-status-blink {
+  animation: status-blink 1.5s infinite ease-in-out;
+}
+
+/* Glassmorphism utility classes */
+.glass-panel {
+  background: rgba(15, 10, 25, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-heavy {
+  background: rgba(12, 7, 20, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(108, 60, 225, 0.2);
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 12px rgba(251, 191, 36, 0.45), 0 0 24px rgba(251, 191, 36, 0.2);
+}
+
+.text-glow-purple {
+  text-shadow: 0 0 12px rgba(108, 60, 225, 0.5), 0 0 24px rgba(108, 60, 225, 0.25);
+}
+
+.border-glow-focus {
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.border-glow-focus:focus {
+  border-color: rgba(108, 60, 225, 0.82);
+  box-shadow: 0 0 15px rgba(108, 60, 225, 0.4);
+  outline: none;
+}

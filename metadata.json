@@ -1,0 +1,6 @@
+{
+  "name": "Syall Premium",
+  "description": "Web verifikasi dan aktivasi premium untuk Alight Motion menggunakan API internal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
